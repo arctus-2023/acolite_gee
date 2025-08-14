@@ -51,8 +51,7 @@ class LevelTOA(object):
 
         self.band_names = descriptions
         self.band_names_sim = [_[1:] for _ in self.band_names]
-        sensing_date = basename.split('_')[1]
-        self.sensing_time = f'{sensing_date} 15:40:00'
+        self.sensing_time = basename.split('_')[2]
 
         self.if_download_auxiliary_data = kwargs['if_download_auxiliary_data'] if 'if_download_auxiliary_data' in kwargs else False
         self.auxiliary_data_source = kwargs['auxiliary_data_source'] if 'auxiliary_data_source' in kwargs else 'gee'
